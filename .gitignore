@@ -1,7 +1,6 @@
 __pycache__/
+.env
 venv/
 outputs/
 *.pyc
 .gitignore
-config.bat
-node_modules
