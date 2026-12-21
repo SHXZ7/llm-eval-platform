@@ -7,6 +7,8 @@ from app.llm.classifier import classify_email, load_prompt
 from app.evals.dataset_loader import load_dataset
 from app.evals.runner import run_evaluation
     
+import utils.transport
+import utils.session
 async def main() -> None:
     prompt_config = load_prompt(
         "app/llm/prompts/v1.yaml"
